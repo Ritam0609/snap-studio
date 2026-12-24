@@ -1,6 +1,25 @@
+<div align="center">
+
 # Snap Studio — Disappear on a Finger Snap
 
-A real-time Thanos-style particle disintegration effect triggered by a finger snap, built for **Google Meet**, **Microsoft Teams**, and **Zoom**. Runs right in your browser with **zero installs**—just double-click `run.bat` on Windows (or `./run.sh` on macOS/Linux) and vanish on command.
+**A real-time Thanos-style particle disintegration effect triggered by a finger snap, built for Google Meet, Microsoft Teams, and Zoom.**
+
+Runs right in your browser with **zero installs** — just double-click `run.bat` on Windows (or `./run.sh` on macOS/Linux) and vanish on command.
+
+<br />
+
+![License: MIT](https://img.shields.io/badge/License-MIT-f59e0b?style=for-the-badge)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=000)
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=fff)
+![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=fff)
+![MediaPipe](https://img.shields.io/badge/MediaPipe-0097A7?style=for-the-badge&logo=google&logoColor=fff)
+![Google Meet](https://img.shields.io/badge/Google%20Meet-00897B?style=for-the-badge&logo=googlemeet&logoColor=fff)
+![OBS Studio](https://img.shields.io/badge/OBS%20Virtual%20Cam-302E31?style=for-the-badge&logo=obsstudio&logoColor=fff)
+![Zero Installs](https://img.shields.io/badge/Zero%20Installs-10B981?style=for-the-badge)
+
+</div>
+
+---
 
 ## Features
 
@@ -106,3 +125,7 @@ snap-disappear/
 - **Canvas 2D** for real-time pixel particle disintegration & reformation
 - **Web Audio API** for finger-snap transient detection & synthesized SFX
 - **MediaPipe Tasks Vision** for selfie segmentation and optional hand-gesture tracking
+
+## License
+
+This project is licensed under the **MIT License** — see the [LICENSE](LICENSE) file for details.
